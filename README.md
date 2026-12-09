@@ -13,26 +13,26 @@ A practical, research-driven notebook for learning enterprise infrastructure in 
 
 ## Learning path
 
-- [ ] [Active Directory notebook (consolidated reference)](active-directory-notebook.md)
-- [ ] [Networking](01-networking/networking-notes.md)
-- [ ] [IPv4 vs IPv6](01-networking/ipv4-vs-ipv6.md)
-- [ ] [Windows Server preparation](02-windows-server/server-preparation.md)
-- [ ] [AD DS installation](03-active-directory/ad-ds-installation.md)
-- [ ] [Domain controller setup](03-active-directory/domain-controller-setup.md)
-- [ ] [Users and groups](03-active-directory/users-and-groups.md)
-- [ ] [Department file shares](04-clients-and-shares/file-shares.md)
-- [ ] [Client domain join and access testing](04-clients-and-shares/client-join-and-testing.md)
-- [ ] [GPO fundamentals](05-group-policy/gpo-fundamentals.md)
-- [ ] [HR drive mapping](05-group-policy/hr-drive-mapping.md)
-- [ ] [Security baseline](05-group-policy/security-baseline.md)
-- [ ] [Computer OUs and GPO scope](05-group-policy/computer-ou-and-gpo-scope.md)
-- [ ] [GPO inheritance and precedence](05-group-policy/gpo-inheritance-and-precedence.md)
-- [ ] [Password policy](05-group-policy/password-policy.md)
-- [ ] [Fine-Grained Password Policies](05-group-policy/fine-grained-password-policies.md)
-- [ ] [GPO troubleshooting](05-group-policy/troubleshooting-gpo.md)
-- [ ] [Windows Firewall hardening](06-security-hardening/windows-firewall.md)
-- [ ] [DNS and network profile troubleshooting](06-security-hardening/dns-and-network-profile-troubleshooting.md)
-- [ ] [Endpoint security — Defender & workstation assessment](06-security-hardening/endpoint-security.md)
+- [X] [Active Directory notebook (consolidated reference)](active-directory-notebook.md)
+- [X] [Networking](01-networking/networking-notes.md)
+- [x] [IPv4 vs IPv6](01-networking/ipv4-vs-ipv6.md)
+- [x] [Windows Server preparation](02-windows-server/server-preparation.md)
+- [x] [AD DS installation](03-active-directory/ad-ds-installation.md)
+- [x] [Domain controller setup](03-active-directory/domain-controller-setup.md)
+- [x] [Users and groups](03-active-directory/users-and-groups.md)
+- [x] [Department file shares](04-clients-and-shares/file-shares.md)
+- [x] [Client domain join and access testing](04-clients-and-shares/client-join-and-testing.md)
+- [x] [GPO fundamentals](05-group-policy/gpo-fundamentals.md)
+- [x] [HR drive mapping](05-group-policy/hr-drive-mapping.md)
+- [x] [Security baseline](05-group-policy/security-baseline.md)
+- [x] [Computer OUs and GPO scope](05-group-policy/computer-ou-and-gpo-scope.md)
+- [x] [GPO inheritance and precedence](05-group-policy/gpo-inheritance-and-precedence.md)
+- [x] [Password policy](05-group-policy/password-policy.md)
+- [x] [Fine-Grained Password Policies](05-group-policy/fine-grained-password-policies.md)
+- [x] [GPO troubleshooting](05-group-policy/troubleshooting-gpo.md)
+- [x] [Windows Firewall hardening](06-security-hardening/windows-firewall.md)
+- [x] [DNS and network profile troubleshooting](06-security-hardening/dns-and-network-profile-troubleshooting.md)
+- [x] [Endpoint security — Defender & workstation assessment](06-security-hardening/endpoint-security.md)
 
 Mark a topic complete when you have documented what you learned, how you verified it, and any useful follow-up work.
 
@@ -66,7 +66,8 @@ enterprise-infrastructure-lab/
 │   └── troubleshooting-gpo.md
 ├── 06-security-hardening/
 │   ├── windows-firewall.md
-│   └── dns-and-network-profile-troubleshooting.md
+│   ├── dns-and-network-profile-troubleshooting.md
+│   └── endpoint-security.md
 └── screenshots/
     └── README.md
 ```
