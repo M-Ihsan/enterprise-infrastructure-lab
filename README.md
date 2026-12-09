@@ -32,6 +32,7 @@ A practical, research-driven notebook for learning enterprise infrastructure in 
 - [ ] [GPO troubleshooting](05-group-policy/troubleshooting-gpo.md)
 - [ ] [Windows Firewall hardening](06-security-hardening/windows-firewall.md)
 - [ ] [DNS and network profile troubleshooting](06-security-hardening/dns-and-network-profile-troubleshooting.md)
+- [ ] [Endpoint security — Defender & workstation assessment](06-security-hardening/endpoint-security.md)
 
 Mark a topic complete when you have documented what you learned, how you verified it, and any useful follow-up work.
 
