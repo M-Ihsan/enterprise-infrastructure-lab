@@ -1,4 +1,4 @@
-# Endpoint Security — Defender Assessment
+# Endpoint Security — Defender & Workstation Assessment
 
 Introduce endpoint security concepts and assess Windows Defender's actual health on `CLIENT01` — not just whether it's enabled, but whether its threat intelligence is current.
 
